@@ -1,4 +1,4 @@
-動かす手順
+Heroku で動かす手順
 
 git clone git@github.com:cloudliner/team_quick.git
 
